@@ -1,0 +1,15 @@
+{
+  "project": {
+    "name": "GAIABIT 專案管理中心",
+    "description": "集中追蹤專案任務、進度與優先順序，讓每個階段清楚可見。",
+    "status_label": "進行中"
+  },
+  "supabase": {
+    "url": "https://YOUR_PROJECT_ID.supabase.co",
+    "anon_key": "YOUR_SUPABASE_ANON_PUBLIC_KEY"
+  },
+  "display": {
+    "language": "zh-TW",
+    "show_public_progress": true
+  }
+}
